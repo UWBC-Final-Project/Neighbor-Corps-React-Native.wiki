@@ -2,4 +2,4 @@ Welcome to the Neighbor-Corps-React-Native wiki!
 
 [React Native Navigation](https://www.youtube.com/watch?v=n5kr99DAjDk)
 
-Article on how to use the tcomb-react-form [how to make react-native forms](https://medium.com/react-native-development/easily-build-forms-in-react-native-9006fcd2a73b)
+Article on how to use the tcomb-react-form [how to make react-native forms](https://medium.com/react-native-development/easily-build-forms-in-react-native-9006fcd2a73b), HOWEVER the article has some inconsistencies with syntax that may cause errors, so please refer to the package's repo for examples of working code [here](https://github.com/gcanti/tcomb-form-native)
