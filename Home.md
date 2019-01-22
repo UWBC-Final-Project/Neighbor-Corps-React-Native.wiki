@@ -5,3 +5,7 @@ Welcome to the Neighbor-Corps-React-Native wiki!
 Article on how to use the tcomb-react-form [how to make react-native forms](https://medium.com/react-native-development/easily-build-forms-in-react-native-9006fcd2a73b), HOWEVER the article has some inconsistencies with syntax that may cause errors, so please refer to the package's repo for examples of working code [here](https://github.com/gcanti/tcomb-form-native)
 
 Here's a great article about using the [Fetch API using React](https://css-tricks.com/using-data-in-react-with-the-fetch-api-and-axios/). This is what Jia referenced for the Camera functionality.
+
+#### Passing Props in React Navigation
+Here's a link to the docs that explains how to pass props alongside our screen nav. For example, when listing out the Tasks, clicking one takes you to the Single Task View based on the Key (which is the mongodb _id).
+[Passing Props in React Navigation](https://reactnavigation.org/docs/en/params.html)
