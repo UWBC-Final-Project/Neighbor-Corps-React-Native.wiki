@@ -11,3 +11,6 @@ Here's a great article about using the [Fetch API using React](https://css-trick
 #### Passing Props in React Navigation
 Here's a link to the docs that explains how to pass props alongside our screen nav. For example, when listing out the Tasks, clicking one takes you to the Single Task View based on the Key (which is the mongodb _id).
 [Passing Props in React Navigation](https://reactnavigation.org/docs/en/params.html)
+
+#### Saving / Editing a Set 
+An article here about [creating and manipulating a set](https://dev.to/claireparker/how-to-create-an-array-of-unique-values-in-javascript-using-sets-5dg6) data type from an array for use on the Users Involved data point to count unique impressions. Sets are like arrays but endure that all values are unique. 
