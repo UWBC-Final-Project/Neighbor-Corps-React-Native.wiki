@@ -14,3 +14,6 @@ Here's a link to the docs that explains how to pass props alongside our screen n
 
 #### Saving / Editing a Set 
 An article here about [creating and manipulating a set](https://dev.to/claireparker/how-to-create-an-array-of-unique-values-in-javascript-using-sets-5dg6) data type from an array for use on the Users Involved data point to count unique impressions. Sets are like arrays but endure that all values are unique. 
+
+#### Custom Fonts
+Here's some documentation form Expo about [how to add custom fonts to React Native](https://docs.expo.io/versions/latest/guides/using-custom-fonts/)
