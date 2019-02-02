@@ -17,3 +17,6 @@ An article here about [creating and manipulating a set](https://dev.to/clairepar
 
 #### Custom Fonts
 Here's some documentation form Expo about [how to add custom fonts to React Native](https://docs.expo.io/versions/latest/guides/using-custom-fonts/)
+
+#### Image Boxes with Overlay Content
+Here's a short article that helped me [insert photos with titles over top of them](https://thekevinscott.com/background-images-in-react-native/)
